@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LocalServe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="sr-only" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(1px,1px,1px,1px);">LocalServe app UI mockup showing sidebar navigation, provider list, and booking panel</h2>
+
+<div class="frame">
+  <div class="label-bar">
+    <div class="dot dot-r"></div>
+    <div class="dot dot-y"></div>
+    <div class="dot dot-g"></div>
+    <div class="url-bar">localserve.com &nbsp;/&nbsp; dashboard</div>
+  </div>
+
+  <div class="win">
+    <div class="topbar">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <div class="logo-mark">A</div>
+        <span style="font-family:'Syne',sans-serif;font-size:13px;color:rgba(255,255,255,0.9);font-weight:700;letter-spacing:.02em;">LocalServe</span>
+      </div>
+      <div class="topbar-right">
+        <div class="tb-pill">My bookings</div>
+        <div class="tb-pill" style="background:rgba(255,255,255,0.08);">Cape Town</div>
+        <div class="tb-avatar">YO</div>
+      </div>
+    </div>
+
+    <div class="body">
+      <div class="sidebar">
+        <div class="nav-item" style="margin-bottom:4px;">
+          <div class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="2" width="6" height="6" rx="1.5" fill="rgba(255,255,255,0.35)"/><rect x="10" y="2" width="6" height="6" rx="1.5" fill="rgba(255,255,255,0.35)"/><rect x="2" y="10" width="6" height="6" rx="1.5" fill="rgba(255,255,255,0.35)"/><rect x="10" y="10" width="6" height="6" rx="1.5" fill="rgba(255,255,255,0.35)"/></svg>
+          </div>
+        </div>
+        <div class="nav-divider"></div>
+        <div class="nav-item">
+          <div class="nav-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/><path d="M5 8l2 2 4-4" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="nav-label">Pay</div>
+        </div>
+        <div class="nav-item">
+          <div class="nav-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13 10.5c0 .3-.07.58-.2.83a1.7 1.7 0 01-.53.65c-.23.17-.5.26-.78.26-.28 0-.56-.09-.79-.26A1.76 1.76 0 0110.2 11.3a1.76 1.76 0 01-.2-.83V5.52c0-.3.07-.58.2-.83.13-.25.31-.47.53-.65.23-.17.5-.26.79-.26.28 0 .55.09.78.26.22.18.4.4.53.65.13.25.2.53.2.83v4.98z" stroke="rgba(255,255,255,0.4)" stroke-width="1.4"/><path d="M10.2 6a4 4 0 10-4.4 0" stroke="rgba(255,255,255,0.4)" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </div>
+          <div class="nav-label">Call</div>
+        </div>
+        <div class="nav-item active">
+          <div class="nav-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="4.5" stroke="rgba(255,255,255,0.9)" stroke-width="1.5"/><path d="M10.5 10.5L13 13" stroke="rgba(255,255,255,0.9)" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="nav-label" style="color:rgba(255,255,255,0.9);">Search</div>
+        </div>
+        <div class="nav-divider"></div>
+        <div class="nav-item">
+          <div class="nav-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="6" r="3" stroke="rgba(255,255,255,0.4)" stroke-width="1.4"/><path d="M2.5 14c0-3.04 2.46-5.5 5.5-5.5s5.5 2.46 5.5 5.5" stroke="rgba(255,255,255,0.4)" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </div>
+          <div class="nav-label">Profile</div>
+        </div>
+        <div style="flex:1;"></div>
+        <div class="nav-item">
+          <div style="display:flex;flex-direction:column;gap:3px;">
+            <div style="width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,0.3);margin:0 auto;"></div>
+            <div style="width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,0.3);margin:0 auto;"></div>
+            <div style="width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,0.3);margin:0 auto;"></div>
+          </div>
+          <div class="nav-label">Settings</div>
+        </div>
+      </div>
+
+      <div class="main">
+        <div class="list-panel">
+          <div class="lp-header">
+            <div class="lp-title">Companies</div>
+            <div class="search-box">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><circle cx="6" cy="6" r="4" stroke="#aaa" stroke-width="1.3"/><path d="M9 9l2 2" stroke="#aaa" stroke-width="1.3" stroke-linecap="round"/></svg>
+              <input placeholder="Search providers...">
+            </div>
+          </div>
+          <div class="tab-row">
+            <div class="tab active">All</div>
+            <div class="tab">Barbers</div>
+            <div class="tab">Salons</div>
+          </div>
+          <div class="provider-list">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div class="detail-panel">
+          <div class="dp-header">
+            <div class="dp-avatar"></div>
+            <div>
+              <div style="display:flex;align-items:center;gap:8px;">
+                <div class="dp-name"></div>
+                <div class="ver-badge"><div class="status-dot"></div> Verified</div>
+              </div>
+              <div class="dp-meta"></div>
+              <div class="rating-row" style="margin-top:4px;">
+                <span class="star">★★★★★</span>
+                <span class="rating-num"></span>
+              </div>
+            </div>
+            <div class="dp-actions">
+              <button class="btn-nav">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" style="display:inline;margin-right:4px;"><path d="M6 1v10M1 6h10" stroke="#00022E" stroke-width="1.5" stroke-linecap="round"/></svg>
+                Call
+              </button>
+              <button class="btn-book">Book now</button>
+            </div>
+          </div>
+
+          <div class="dp-body">
+            <div class="info-strip">
+              <!-- Populated by JS -->
+            </div>
+
+            <div class="booking-card">
+              <div style="font-size:12px;font-weight:500;color:#00022E;letter-spacing:.05em;text-transform:uppercase;">New booking</div>
+              <div class="bc-row">
+                <div class="bc-user-av">YO</div>
+                <div class="bc-right">
+                  <div class="bc-label">Describe your booking</div>
+                  <div style="display:flex;gap:10px;align-items:flex-start;">
+                    <textarea class="bc-textarea" placeholder="e.g. Fade + line-up, Saturday morning..."></textarea>
+                    <div class="photo-box">
+                      <svg class="photo-icon" viewBox="0 0 22 22" fill="none"><rect x="2" y="5" width="18" height="13" rx="2.5" stroke="#c8cce0" stroke-width="1.4"/><circle cx="11" cy="11.5" r="3" stroke="#c8cce0" stroke-width="1.4"/><path d="M8 5l1.5-2h3L14 5" stroke="#c8cce0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                      <div class="photo-txt">Photos</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="bc-label" style="margin-bottom:8px;">Select service</div>
+                <div class="services-row">
+                  <!-- Populated by JS -->
+                </div>
+              </div>
+
+              <button class="book-btn">
+                <!-- Populated by JS -->
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
